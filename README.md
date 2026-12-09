@@ -39,4 +39,3 @@ cmake --build build
 ./build/run_test
 ```
 
-sdad
